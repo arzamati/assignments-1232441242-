@@ -9,6 +9,14 @@ h1 {
     color: #FFFFFF;
     text-align: center;
     padding: 20px;
+    background-color: #D52B1E;
+}
+
+h2 {
+    color: #FFFFFF;
+    text-align: center;
+    padding: 5px;
+    background-color: #D52B1E;
 }
 
 p {
