@@ -7,9 +7,14 @@ body {
 
 h1 {
     color: #FFFFFF;
-    text-align: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
     padding: 20px;
     background-color: #D52B1E;
+    width: 50%;        
+    height: 100px;
+    overflow: hidden;    
 }
 
 h2 {
@@ -25,6 +30,9 @@ p {
     padding: 5px;
     background-color: #FFFFFF;
     border: 3px solid #000000;
+    width: 300px;        
+    height: 100px;       
+    overflow: hidden;    
 }
 
 a {
@@ -37,4 +45,12 @@ a {
     margin: 5px;
     text-align: center;
     border-radius: 5px;
+}
+
+.background {
+    background-image: url("../IMG/Ñacunday-salto_vista_panoramica.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
