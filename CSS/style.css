@@ -48,7 +48,7 @@ a {
 }
 
 .background {
-    background-image: url("../IMG/Ñacunday-salto_vista_panoramica.png");
+    background-image: url("/IMG/Ñacunday-salto_vista_panoramica.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
