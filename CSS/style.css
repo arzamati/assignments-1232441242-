@@ -13,8 +13,7 @@ h1 {
     padding: 20px;
     background-color: #D52B1E;
     width: 50%;        
-    height: 100px;
-    overflow: hidden;    
+    height: 50px;
 }
 
 h2 {
@@ -43,7 +42,7 @@ a {
     border: 3px solid #FFFFFF;
     display: inline-block;
     margin: 5px;
-    text-align: center;
+    text-align: right;
     border-radius: 5px;
 }
 
@@ -52,5 +51,6 @@ a {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
+    margin: 0;
+    text-align: center;    
 }
