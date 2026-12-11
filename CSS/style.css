@@ -25,14 +25,22 @@ h2 {
     background-color: #D52B1E;
 }
 
-.center p{
-    color: #000000;
+
+img {
+    width: fit-content;
+    margin-inline: auto;
+    height: 500px;
+    width: 500px;
+}
+.center{
+    color: #ffffff;
+    font-size: 100px;
+    font-family: "Lucida Sans", "Lucida Grande", Lucida, sans-serif;
+    font-weight: bold;
     text-align: left;
-    padding: 5px;
-    background-color: #FFFFFF;
-    border: 3px solid #000000;
-    width: 300px;        
-    height: 200px;
+    padding: 10px;
+    width: 1000px;        
+    height: 500px;
     overflow: hidden;    
 }
 
@@ -55,6 +63,7 @@ footer {
   right: 0;
   text-align: left;
   padding: 10px;
+  background-color: #ffffff;
 }
 
 .background {
