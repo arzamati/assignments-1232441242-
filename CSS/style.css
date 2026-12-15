@@ -27,17 +27,27 @@ img {
     height: 500px;
     width: 500px;
 }
-.center{
-    color: #ffffff;
-    font-size: 100px;
-    font-family: "Lucida Sans", "Lucida Grande", Lucida, sans-serif;
-    font-weight: bold;
-    text-align: left;
+
+p {
+    background-color: #0038A8;
+    color: #FFFFFF;
     padding: 10px;
-    width: 1000px;        
-    height: 500px;
-    overflow: hidden;    
+    text-align: center;
 }
+
+nav {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px;
+    background-color: #FFFFFF;
+    display: inline-block;
+    border: 3px solid #0038A8;
+    text-align: right;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
 
 footer {
   position: fixed;
@@ -58,22 +68,22 @@ footer {
     text-align: center;    
 }
 
-p {
-    background-color: #0038A8;
-    color: #FFFFFF;
-    padding: 10px;
-    text-align: center;
+.background2 {
+    background-image: url("../IMG/1280px-Olivaceous_Woodcreeper_-_Flickr_-_GregTheBusker.jpg");;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    text-align: center;    
 }
 
-nav{
-    color: #FFFFFF;
-    text-decoration: none;
+.center{
+    color: #ffffff;
+    font-size: 100px;
+    font-family: "Lucida Sans", "Lucida Grande", Lucida, sans-serif;
+    font-weight: bold;
+    text-align: left;
     padding: 10px;
-    background-color: #FFFFFF;
-    display: inline-block;
-    border: 3px solid #0038A8;
-    text-align: right;
-    position: fixed;
-    top: 10px;
-    right: 10px;
+    width: 1000px;        
+    height: 500px;
+    overflow: hidden;    
 }
