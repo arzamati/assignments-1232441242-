@@ -68,15 +68,30 @@ footer {
 }
 
 .background2 {
-    background-image: url("../IMG/1280px-Olivaceous_Woodcreeper_-_Flickr_-_GregTheBusker.jpg");;
+    background-image: url("../IMG/Cerro_Cora.jpg");
     background-position: center;
     background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
     margin: 0;
-    text-align: center;    
+    text-align: center;
 }
 
+.background3 {
+    background-image: url("../IMG/1280px-Sopa_paraguaya_\(ración\).jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+
 .title{
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 100px;
     font-family: "Lucida Sans", "Lucida Grande", Lucida, sans-serif;
     font-weight: bold;
@@ -86,3 +101,4 @@ footer {
     height: 500px;
     overflow: hidden;    
 }
+
