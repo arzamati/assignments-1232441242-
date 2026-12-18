@@ -15,9 +15,10 @@ h1 {
 
 h2 {
     color: #FFFFFF;
-    text-align: right;
+    text-align: left;
     padding: 5px;
     background-color: #D52B1E;
+    max-width: fit-content;
 }
 
 
@@ -31,8 +32,9 @@ img {
 p {
     background-color: #FFFFFF;
     color: #0038A8;
-    padding: 10px;
-    text-align: center;
+    padding: 5px;
+    text-align: left;
+    max-width: 800px;
 }
 
 nav {
